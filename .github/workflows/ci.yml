@@ -54,7 +54,7 @@ jobs:
         os: [ubuntu-latest, windows-latest, macOS-latest]
         jdk: [graalvm-ce-java11@21.1.0]
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v3
         with:
           submodules: true
       - uses: olafurpg/setup-scala@v13
@@ -78,7 +78,7 @@ jobs:
         os: [ubuntu-latest, windows-latest, macOS-latest]
         jdk: [graalvm-ce-java11@21.1.0]
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v3
         with:
           submodules: true
       - uses: olafurpg/setup-scala@v13
